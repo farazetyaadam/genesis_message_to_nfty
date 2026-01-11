@@ -1,0 +1,1 @@
+print('Pesan untuk NFTY: Genesis telah terjadi.')
